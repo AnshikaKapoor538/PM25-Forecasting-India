@@ -1,6 +1,6 @@
 # Forecasting Hourly and Day-Ahead PM2.5 in Indian Cities with Machine Learning
 
-**Project ID:** 44C-V2  
+**Project ID:** 44C  
 **Institution:** Goa Institute of Management  
 **Forecast horizons:** 1 hour and 24 hours  
 **Baseline:** Persistence forecasting
