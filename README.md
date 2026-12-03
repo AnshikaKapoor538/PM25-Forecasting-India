@@ -100,8 +100,3 @@ For reproducibility, use the Kaggle source file specified above, the package ver
 
 The repository contains the notebook and instructions for obtaining the data; it does not redistribute the raw dataset.
 
-## AI-use declaration
-
-Generative AI assistance (ChatGPT) was used during the development and final review of this project to support selected tasks, including reviewing the project notebook for potential methodological and reproducibility issues, explaining and checking analytical outputs, identifying items requiring verification, and assisting with the preparation and editing of project documentation, including the repository README. The AI tool was not treated as an independent source of empirical evidence. The project team remains responsible for the dataset, code, model execution, interpretation of results, references and final submitted work. AI-assisted suggestions and outputs should be retained only where independently checked and verified.
-
-The project team must ensure that the final submitted text and code comply with the course's AI-use limit and declaration requirements. This README does not certify a Turnitin percentage.
